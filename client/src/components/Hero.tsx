@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { useLocation } from "wouter";
-import heroImage from "@assets/generated_images/Hero_bedroom_with_candles_5e028591.png";
+import heroImage from "@assets/generated_images/Candles_hero_image_f2a682ba.png";
 
 export default function Hero() {
   const [, setLocation] = useLocation();
