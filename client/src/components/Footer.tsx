@@ -22,18 +22,14 @@ export default function Footer() {
             <ul className="space-y-2">
               <li>
                 <Link href="/candles" data-testid="link-footer-candles">
-                  <span className="text-muted-foreground hover:text-foreground cursor-pointer">Candles</span>
+                  <span className="text-muted-foreground hover:text-foreground cursor-pointer">All Candles</span>
                 </Link>
               </li>
               <li>
-                <Link href="/bedroom" data-testid="link-footer-beds">
-                  <span className="text-muted-foreground hover:text-foreground cursor-pointer">Beds</span>
-                </Link>
+                <span className="text-muted-foreground hover:text-foreground cursor-pointer">Seasonal Collections</span>
               </li>
               <li>
-                <Link href="/bedroom" data-testid="link-footer-nightstands">
-                  <span className="text-muted-foreground hover:text-foreground cursor-pointer">Nightstands</span>
-                </Link>
+                <span className="text-muted-foreground hover:text-foreground cursor-pointer">Gift Sets</span>
               </li>
             </ul>
           </div>

@@ -23,12 +23,6 @@ export default function FilterSidebar({
   onBedSizeChange,
   onClearFilters
 }: FilterSidebarProps) {
-  const categories = [
-    { value: "candle", label: "Candles" },
-    { value: "bed", label: "Beds" },
-    { value: "nightstand", label: "Nightstands" }
-  ];
-
   const seasons = [
     { value: "christmas", label: "Christmas" },
     { value: "spring", label: "Spring" },
@@ -36,13 +30,7 @@ export default function FilterSidebar({
     { value: "fall", label: "Fall" }
   ];
 
-  const bedSizes = [
-    { value: "single", label: "Single" },
-    { value: "double", label: "Double" },
-    { value: "children", label: "Children's" }
-  ];
-
-  const hasActiveFilters = selectedCategories.length > 0 || selectedSeasons.length > 0 || selectedBedSizes.length > 0;
+  const hasActiveFilters = selectedSeasons.length > 0;
 
   return (
     <Card>
@@ -61,31 +49,7 @@ export default function FilterSidebar({
       </CardHeader>
       <CardContent className="space-y-6">
         <div>
-          <h3 className="font-semibold mb-3">Category</h3>
-          <div className="space-y-2">
-            {categories.map((category) => (
-              <div key={category.value} className="flex items-center gap-2">
-                <Checkbox
-                  id={`category-${category.value}`}
-                  checked={selectedCategories.includes(category.value)}
-                  onCheckedChange={() => onCategoryChange(category.value)}
-                  data-testid={`checkbox-category-${category.value}`}
-                />
-                <Label 
-                  htmlFor={`category-${category.value}`}
-                  className="cursor-pointer"
-                >
-                  {category.label}
-                </Label>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <Separator />
-
-        <div>
-          <h3 className="font-semibold mb-3">Candle Season</h3>
+          <h3 className="font-semibold mb-3">Season</h3>
           <div className="space-y-2">
             {seasons.map((season) => (
               <div key={season.value} className="flex items-center gap-2">
@@ -100,30 +64,6 @@ export default function FilterSidebar({
                   className="cursor-pointer"
                 >
                   {season.label}
-                </Label>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <Separator />
-
-        <div>
-          <h3 className="font-semibold mb-3">Bed Size</h3>
-          <div className="space-y-2">
-            {bedSizes.map((size) => (
-              <div key={size.value} className="flex items-center gap-2">
-                <Checkbox
-                  id={`size-${size.value}`}
-                  checked={selectedBedSizes.includes(size.value)}
-                  onCheckedChange={() => onBedSizeChange(size.value)}
-                  data-testid={`checkbox-size-${size.value}`}
-                />
-                <Label 
-                  htmlFor={`size-${size.value}`}
-                  className="cursor-pointer"
-                >
-                  {size.label}
                 </Label>
               </div>
             ))}

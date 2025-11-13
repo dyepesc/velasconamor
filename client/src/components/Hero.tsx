@@ -15,10 +15,10 @@ export default function Hero() {
       
       <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
         <h1 className="text-5xl md:text-6xl font-bold text-white mb-4" data-testid="text-hero-title">
-          Transform Your Space
+          A Gift of Love and Sentiments
         </h1>
         <p className="text-xl md:text-2xl text-white/90 mb-8" data-testid="text-hero-subtitle">
-          Discover premium candles and bedroom furniture for every season
+          Every candle tells a story, lighting moments that matter and creating memories that last forever
         </p>
         <div className="flex gap-4 justify-center flex-wrap">
           <Button 
@@ -28,16 +28,7 @@ export default function Hero() {
             onClick={() => setLocation("/candles")}
             data-testid="button-shop-candles"
           >
-            Shop Candles
-          </Button>
-          <Button 
-            size="lg"
-            variant="outline"
-            className="bg-background/20 backdrop-blur-md border-white/30 text-white hover:bg-background/30"
-            onClick={() => setLocation("/bedroom")}
-            data-testid="button-shop-furniture"
-          >
-            Shop Bedroom Furniture
+            Shop Our Collection
           </Button>
         </div>
       </div>

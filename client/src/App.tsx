@@ -6,7 +6,6 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
 import Candles from "@/pages/Candles";
-import Bedroom from "@/pages/Bedroom";
 import { useEffect } from "react";
 
 function Router() {
@@ -14,7 +13,6 @@ function Router() {
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/candles" component={Candles} />
-      <Route path="/bedroom" component={Bedroom} />
       <Route component={NotFound} />
     </Switch>
   );

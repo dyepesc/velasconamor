@@ -53,12 +53,7 @@ export default function Header({ cartItemCount = 0, onSearchChange }: HeaderProp
             </Link>
             <Link href="/candles" data-testid="link-candles">
               <span className={`cursor-pointer hover-elevate px-3 py-2 rounded-md ${location === "/candles" ? "text-primary font-semibold" : "text-foreground"}`}>
-                Candles
-              </span>
-            </Link>
-            <Link href="/bedroom" data-testid="link-bedroom">
-              <span className={`cursor-pointer hover-elevate px-3 py-2 rounded-md ${location === "/bedroom" ? "text-primary font-semibold" : "text-foreground"}`}>
-                Beds & Nightstands
+                Shop All
               </span>
             </Link>
           </nav>
