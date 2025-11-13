@@ -127,9 +127,9 @@ export default function Candles() {
       <main className="flex-1">
         <div className="bg-primary/10 py-12">
           <div className="max-w-7xl mx-auto px-4">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">Seasonal Candles</h1>
+            <h1 className="text-4xl md:text-5xl font-bold mb-4">Nuestras Velas</h1>
             <p className="text-lg text-muted-foreground">
-              Hand-poured candles for every season
+              Velas artesanales hechas a mano para cada ocasión
             </p>
           </div>
         </div>
@@ -137,7 +137,7 @@ export default function Candles() {
         <div className="max-w-7xl mx-auto px-4 py-8">
           {activeFilters.length > 0 && (
             <div className="mb-6 flex items-center gap-2 flex-wrap">
-              <span className="text-sm text-muted-foreground">Active filters:</span>
+              <span className="text-sm text-muted-foreground">Filtros activos:</span>
               {activeFilters.map(filter => (
                 <Badge key={filter} variant="secondary" data-testid={`badge-filter-${filter}`}>
                   {filter.charAt(0).toUpperCase() + filter.slice(1)}
@@ -162,7 +162,7 @@ export default function Candles() {
             <div className="flex-1">
               <div className="mb-6">
                 <p className="text-muted-foreground">
-                  Showing {filteredProducts.length} {filteredProducts.length === 1 ? 'product' : 'products'}
+                  Mostrando {filteredProducts.length} {filteredProducts.length === 1 ? 'producto' : 'productos'}
                 </p>
               </div>
 
@@ -184,7 +184,7 @@ export default function Candles() {
 
               {filteredProducts.length === 0 && (
                 <div className="text-center py-16">
-                  <p className="text-muted-foreground text-lg">No products found matching your filters.</p>
+                  <p className="text-muted-foreground text-lg">No se encontraron productos con tus filtros.</p>
                 </div>
               )}
             </div>

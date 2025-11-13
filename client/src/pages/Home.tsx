@@ -113,18 +113,18 @@ export default function Home() {
         
         <section className="max-w-7xl mx-auto px-4 py-16">
           <div className="text-center mb-8">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Welcome to Our Candle Collection</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Bienvenido a Nuestra Colección de Velas</h2>
             <p className="text-muted-foreground text-lg max-w-3xl mx-auto mb-8">
-              Candles are more than just light. They are symbols of warmth, comfort, and connection. 
-              Whether celebrating special moments or creating everyday magic, our hand-poured candles 
-              carry sentiments that words cannot express. Each flame tells a story of love, hope, and cherished memories.
+              Las velas son más que luz. Son símbolos de calidez, comodidad y conexión. 
+              Ya sea celebrando momentos especiales o creando magia cotidiana, nuestras velas artesanales 
+              llevan sentimientos que las palabras no pueden expresar. Cada llama cuenta una historia de amor, esperanza y recuerdos preciados.
             </p>
           </div>
 
           <div className="text-center mb-12">
-            <h3 className="text-2xl font-semibold mb-4">Seasonal Collections</h3>
+            <h3 className="text-2xl font-semibold mb-4">Nuestras Colecciones</h3>
             <p className="text-muted-foreground">
-              Discover scents crafted for every season of your life
+              Descubre aromas creados para cada momento de tu vida
             </p>
           </div>
 
@@ -151,29 +151,29 @@ export default function Home() {
               onClick={() => setLocation("/candles")}
               data-testid="button-view-all"
             >
-              View All Candles
+              Ver Todas las Velas
             </Button>
           </div>
         </section>
 
         <section className="bg-muted py-16">
           <div className="max-w-7xl mx-auto px-4 text-center">
-            <h2 className="text-3xl font-bold mb-8">Why Choose Our Candles?</h2>
+            <h2 className="text-3xl font-bold mb-8">¿Por Qué Elegir Nuestras Velas?</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div>
                 <div className="text-4xl mb-4">🕯️</div>
-                <h3 className="font-semibold text-xl mb-2">Hand-Poured with Love</h3>
-                <p className="text-muted-foreground">Each candle crafted with care</p>
+                <h3 className="font-semibold text-xl mb-2">Hechas a Mano con Amor</h3>
+                <p className="text-muted-foreground">Cada vela elaborada con cuidado</p>
               </div>
               <div>
                 <div className="text-4xl mb-4">🌿</div>
-                <h3 className="font-semibold text-xl mb-2">Natural Ingredients</h3>
-                <p className="text-muted-foreground">Eco-friendly & sustainable</p>
+                <h3 className="font-semibold text-xl mb-2">Ingredientes Naturales</h3>
+                <p className="text-muted-foreground">Ecológicas y sostenibles</p>
               </div>
               <div>
                 <div className="text-4xl mb-4">💝</div>
-                <h3 className="font-semibold text-xl mb-2">Perfect Gifts</h3>
-                <p className="text-muted-foreground">Share love & sentiments</p>
+                <h3 className="font-semibold text-xl mb-2">Regalos Perfectos</h3>
+                <p className="text-muted-foreground">Comparte amor y sentimientos</p>
               </div>
             </div>
           </div>

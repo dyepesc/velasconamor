@@ -18,55 +18,55 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           <div>
-            <h3 className="font-bold text-lg mb-4">Shop</h3>
+            <h3 className="font-bold text-lg mb-4">Comprar</h3>
             <ul className="space-y-2">
               <li>
                 <Link href="/candles" data-testid="link-footer-candles">
-                  <span className="text-muted-foreground hover:text-foreground cursor-pointer">All Candles</span>
+                  <span className="text-muted-foreground hover:text-foreground cursor-pointer">Todas las Velas</span>
                 </Link>
               </li>
               <li>
-                <span className="text-muted-foreground hover:text-foreground cursor-pointer">Seasonal Collections</span>
+                <span className="text-muted-foreground hover:text-foreground cursor-pointer">Colecciones</span>
               </li>
               <li>
-                <span className="text-muted-foreground hover:text-foreground cursor-pointer">Gift Sets</span>
+                <span className="text-muted-foreground hover:text-foreground cursor-pointer">Sets de Regalo</span>
               </li>
             </ul>
           </div>
 
           <div>
-            <h3 className="font-bold text-lg mb-4">Customer Service</h3>
+            <h3 className="font-bold text-lg mb-4">Servicio al Cliente</h3>
             <ul className="space-y-2 text-muted-foreground">
-              <li className="hover:text-foreground cursor-pointer">Shipping Info</li>
-              <li className="hover:text-foreground cursor-pointer">Returns</li>
-              <li className="hover:text-foreground cursor-pointer">Contact Us</li>
+              <li className="hover:text-foreground cursor-pointer">Información de Envío</li>
+              <li className="hover:text-foreground cursor-pointer">Devoluciones</li>
+              <li className="hover:text-foreground cursor-pointer">Contáctanos</li>
             </ul>
           </div>
 
           <div>
-            <h3 className="font-bold text-lg mb-4">About</h3>
+            <h3 className="font-bold text-lg mb-4">Acerca de</h3>
             <ul className="space-y-2 text-muted-foreground">
-              <li className="hover:text-foreground cursor-pointer">Our Story</li>
-              <li className="hover:text-foreground cursor-pointer">Sustainability</li>
-              <li className="hover:text-foreground cursor-pointer">Careers</li>
+              <li className="hover:text-foreground cursor-pointer">Nuestra Historia</li>
+              <li className="hover:text-foreground cursor-pointer">Sostenibilidad</li>
+              <li className="hover:text-foreground cursor-pointer">Carreras</li>
             </ul>
           </div>
 
           <div>
-            <h3 className="font-bold text-lg mb-4">Newsletter</h3>
+            <h3 className="font-bold text-lg mb-4">Boletín</h3>
             <p className="text-sm text-muted-foreground mb-4">
-              Get updates on new arrivals and special offers
+              Recibe actualizaciones sobre nuevos productos y ofertas especiales
             </p>
             <form onSubmit={handleSubscribe} className="space-y-2">
               <Input 
                 type="email" 
-                placeholder="Enter your email"
+                placeholder="Ingresa tu correo"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 data-testid="input-newsletter"
               />
               <Button type="submit" className="w-full" data-testid="button-subscribe">
-                Subscribe
+                Suscribirse
               </Button>
             </form>
           </div>
@@ -85,7 +85,7 @@ export default function Footer() {
             </Button>
           </div>
           <p className="text-sm text-muted-foreground">
-            © 2024 CozyHome. All rights reserved.
+            © 2024 Velas con Amor. Todos los derechos reservados.
           </p>
         </div>
       </div>

@@ -84,7 +84,7 @@ export default function ProductCard({
           data-testid={`button-add-to-cart-${id}`}
         >
           <ShoppingCart className="w-4 h-4" />
-          Add to Cart
+          Agregar al Carrito
         </Button>
       </CardFooter>
     </Card>

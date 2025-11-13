@@ -23,11 +23,17 @@ export default function FilterSidebar({
   onBedSizeChange,
   onClearFilters
 }: FilterSidebarProps) {
-  const seasons = [
-    { value: "christmas", label: "Christmas" },
-    { value: "spring", label: "Spring" },
-    { value: "summer", label: "Summer" },
-    { value: "fall", label: "Fall" }
+  const categories = [
+    { value: "decorativas", label: "Velas decorativas" },
+    { value: "baby-shower", label: "Recordatorio para baby shower" },
+    { value: "matrimonio", label: "Recordatorio para matrimonio" },
+    { value: "florales", label: "Regalos florales" },
+    { value: "animales", label: "Colección Animal o mascotas" },
+    { value: "navidad", label: "Navidad" },
+    { value: "amor", label: "Amor" },
+    { value: "religiosos", label: "Religiosos" },
+    { value: "cumpleanos", label: "Para Cumpleaños" },
+    { value: "regalos", label: "Regalos" }
   ];
 
   const hasActiveFilters = selectedSeasons.length > 0;
@@ -35,7 +41,7 @@ export default function FilterSidebar({
   return (
     <Card>
       <CardHeader className="flex flex-row items-center justify-between gap-2 space-y-0 pb-4">
-        <CardTitle className="text-xl">Filters</CardTitle>
+        <CardTitle className="text-xl">Filtros</CardTitle>
         {hasActiveFilters && (
           <Button 
             variant="ghost" 
@@ -43,27 +49,27 @@ export default function FilterSidebar({
             onClick={onClearFilters}
             data-testid="button-clear-filters"
           >
-            Clear All
+            Limpiar Todo
           </Button>
         )}
       </CardHeader>
       <CardContent className="space-y-6">
         <div>
-          <h3 className="font-semibold mb-3">Season</h3>
+          <h3 className="font-semibold mb-3">Categorías</h3>
           <div className="space-y-2">
-            {seasons.map((season) => (
-              <div key={season.value} className="flex items-center gap-2">
+            {categories.map((category) => (
+              <div key={category.value} className="flex items-center gap-2">
                 <Checkbox
-                  id={`season-${season.value}`}
-                  checked={selectedSeasons.includes(season.value)}
-                  onCheckedChange={() => onSeasonChange(season.value)}
-                  data-testid={`checkbox-season-${season.value}`}
+                  id={`category-${category.value}`}
+                  checked={selectedSeasons.includes(category.value)}
+                  onCheckedChange={() => onSeasonChange(category.value)}
+                  data-testid={`checkbox-category-${category.value}`}
                 />
                 <Label 
-                  htmlFor={`season-${season.value}`}
+                  htmlFor={`category-${category.value}`}
                   className="cursor-pointer"
                 >
-                  {season.label}
+                  {category.label}
                 </Label>
               </div>
             ))}

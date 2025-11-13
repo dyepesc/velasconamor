@@ -42,18 +42,18 @@ export default function Header({ cartItemCount = 0, onSearchChange }: HeaderProp
       <div className="max-w-7xl mx-auto px-4 py-4">
         <div className="flex items-center justify-between gap-4 flex-wrap">
           <Link href="/" data-testid="link-home">
-            <h1 className="text-2xl font-bold text-primary cursor-pointer">CozyHome</h1>
+            <h1 className="text-2xl font-bold text-primary cursor-pointer">Velas con Amor</h1>
           </Link>
 
           <nav className="hidden md:flex items-center gap-6">
             <Link href="/" data-testid="link-home-nav">
               <span className={`cursor-pointer hover-elevate px-3 py-2 rounded-md ${location === "/" ? "text-primary font-semibold" : "text-foreground"}`}>
-                Home
+                Inicio
               </span>
             </Link>
             <Link href="/candles" data-testid="link-candles">
               <span className={`cursor-pointer hover-elevate px-3 py-2 rounded-md ${location === "/candles" ? "text-primary font-semibold" : "text-foreground"}`}>
-                Shop All
+                Nuestras Velas
               </span>
             </Link>
           </nav>
@@ -63,7 +63,7 @@ export default function Header({ cartItemCount = 0, onSearchChange }: HeaderProp
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
               <Input
                 type="search"
-                placeholder="Search products..."
+                placeholder="Buscar productos..."
                 className="pl-10"
                 value={searchValue}
                 onChange={(e) => handleSearch(e.target.value)}
